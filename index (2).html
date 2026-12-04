@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="FP&amp;A portfolio of RODRIGO HERNANDEZ MC KELLIGAN: management reporting, profitability analysis, hiring decisions and a Power BI KPI dashboard, built on a fictional company.">
+<meta property="og:title" content="RODRIGO HERNANDEZ MC KELLIGAN · FP&amp;A Portfolio">
+<meta property="og:description" content="Management reporting, profitability analysis, hiring decisions and a Power BI dashboard, built end to end on one fictional company.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rodrigomckelligan-web.github.io/">
+<meta property="og:image" content="https://rodrigomckelligan-web.github.io/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<title>RODRIGO HERNANDEZ MC KELLIGAN · FP&amp;A Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, credible, a finance professional's work laid out like a good annual report.
+   IDEA: a desk of printed board packs; each case is a pack you can leaf through.
+   PICTURE: three report pages fanned in the hero; each case a sideways strip of real pages.
+   COLOUR and TYPE: ivory paper, navy ink, teal accent (the decks' own palette); Source Serif titles, Source Sans body.
+   LAYOUT: hero, project, three cases, Power BI, models, connect; one column of bands, full-width grounds. */
+:root{color-scheme:light dark;--bg:light-dark(#F6F3E9,#11192A);--panel:light-dark(#FFFFFF,#18233A);--ink:light-dark(#22303D,#E7ECF2);--navy:light-dark(#1E3658,#C9D7EA);--mute:light-dark(#5A6672,#A5B1BF);--rule:light-dark(#DAD6CA,#2C3A52);--teal:light-dark(#0E7F81,#5FC6C2);--deep:#1E3658}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",Calibri,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Cambria,Georgia,serif;color:var(--navy);line-height:1.1;text-wrap:balance;margin:0}
+p{margin:0;text-wrap:pretty}
+a{color:var(--teal)}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:6px;border:1px solid var(--navy);background:var(--navy);color:var(--bg);font:600 15px/1.2 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--navy)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.note{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,52px)}
+.role{font-size:20px;color:var(--ink);margin:14px 0 22px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.contact{font-size:15px;color:var(--mute)}
+.fan{position:relative;aspect-ratio:16/11}
+.fan img{position:absolute;width:78%;height:auto;border-radius:4px;box-shadow:0 18px 40px -18px rgba(20,30,50,.45),0 0 0 1px rgba(30,54,88,.12);background:#fff}
+.fan img:nth-child(1){left:0;top:4%;transform:rotate(-4deg)}
+.fan img:nth-child(2){left:11%;top:16%;transform:rotate(1.5deg)}
+.fan img:nth-child(3){right:0;top:30%;transform:rotate(4deg)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.fan{order:-1;aspect-ratio:16/12}}
+</style>
+<header class="band"><div class="wrap hero">
+  <div>
+    <h1>RODRIGO HERNANDEZ MC KELLIGAN</h1>
+    <p class="role">FP&amp;A and profitability analysis that turns financial data into decisions owners can act on.</p>
+    <div class="acts">
+      <button class="btn dl" data-f="FPA_Portfolio_Rodrigo_Hernandez_Mc_Kelligan.pdf">Download portfolio (PDF)</button>
+      <a class="btn ghost" href="https://www.linkedin.com/in/rodrigo-hern%C3%A1ndez-mc-kelligan-b6398516a" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="contact">rodrigomckelligan@gmail.com</p>
+  </div>
+  <div class="fan" aria-hidden="true">
+    <img src="hr2.jpg" alt=""><img src="pr3.jpg" alt=""><img src="mp2.jpg" alt="">
+  </div>
+</div></header>
+
+<style>
+.proj{background:var(--deep);color:#E7ECF2}
+.proj h2{color:#fff;font-size:clamp(28px,3.4vw,40px);max-width:24ch}
+.proj .lead{max-width:68ch;margin:16px 0 28px;color:#D3DCE7}
+.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:#34507A;border:1px solid #34507A;border-radius:6px;overflow:hidden}
+.kit a{display:block;background:var(--deep);padding:18px;text-decoration:none;color:#E7ECF2}
+.kit a:hover{background:#243F66}
+.kit b{display:block;color:#fff;font-size:17px;margin-bottom:4px}
+.kit span{font-size:14px;color:#B9C6D6}
+.disc{margin-top:18px;font-size:14px;color:#9FD6CF}
+</style>
+<section class="band proj"><div class="wrap">
+  <h2>One company, end to end: from monthly reporting to forward-looking decisions</h2>
+  <p class="lead">Northpoint Digital is an independent digital agency with $4.6M of net revenue year to date, 23 clients and a mix of retainers and fixed-fee projects. I built the dataset, the models, a Power BI dashboard and three executive reviews to show how FP&amp;A answers an owner's real questions.</p>
+  <nav class="kit" aria-label="Deliverables">
+    <a href="#management-pack"><b>Monthly Management Pack</b><span>9-page executive pack</span></a>
+    <a href="#profitability"><b>Profitability Review</b><span>Clients, services, projects</span></a>
+    <a href="#hiring"><b>Hiring Decision Review</b><span>Scenarios and decision gates</span></a>
+    <a href="#power-bi"><b>Power BI KPI Dashboard</b><span>4 report pages</span></a>
+    <a href="#models"><b>Excel models</b><span>Dataset and FY2027 forecast</span></a>
+  </nav>
+  <p class="disc">Northpoint Digital is fictional and every figure comes from an illustrative dataset. No client or employer data is used.</p>
+</div></section>
+
+<style>
+.case{border-bottom:1px solid var(--rule)}
+.chead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:22px}
+.eyebrow{font-size:15px;font-weight:700;color:var(--teal);margin-bottom:8px}
+.case h2{font-size:clamp(26px,3vw,36px)}
+.facts{display:grid;gap:10px;font-size:16px}
+.facts b{color:var(--navy)}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px}
+.strip figure{flex:0 0 min(78%,620px);margin:0;scroll-snap-align:start}
+.strip img{width:100%;height:auto;display:block;border-radius:4px;box-shadow:0 0 0 1px var(--rule),0 10px 24px -16px rgba(20,30,50,.5);background:#fff}
+.strip figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.cbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:6px}
+.nav{display:flex;gap:8px}
+.nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--panel);color:var(--navy);font-size:18px;cursor:pointer}
+@media(max-width:760px){.chead{grid-template-columns:1fr}}
+</style>
+<main id="cases"></main>
+
+<style>
+.pbi{background:var(--panel)}
+.pages{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:24px 0}
+.pg{border-top:3px solid var(--navy);padding-top:12px}
+.pg h3{font-size:20px;margin-bottom:8px}
+.pg ul{margin:0;padding-left:18px;font-size:15px;color:var(--ink)}
+.pg li{margin-bottom:4px}
+.tech{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tech span{font-size:14px;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;color:var(--mute)}
+</style>
+<section class="band pbi" id="power-bi"><div class="wrap">
+  <p class="eyebrow">Power BI</p>
+  <h2 style="font-size:clamp(26px,3vw,36px)">KPI dashboard: four pages, each headed by the finding, not the metric</h2>
+  <p style="max-width:68ch;margin-top:12px">Built as a Power BI project (PBIP) on the same Northpoint dataset, with a custom theme, a month slicer and five KPI cards per page. Every page title and chart title states what the data shows.</p>
+  <div class="strip pstrip" tabindex="0" aria-label="Dashboard pages" style="margin-top:22px">
+    <figure><img src="pbi1.jpg" alt="Overview page" loading="lazy" width="1522" height="880"><figcaption>01 · Overview: net revenue is 2% below budget, but EBITDA is 33% behind</figcaption></figure>
+    <figure><img src="pbi2.jpg" alt="Revenue and clients page" loading="lazy" width="1522" height="880"><figcaption>02 · Revenue &amp; Clients: retainers up 12%, project fees down 10%, one client at 24%</figcaption></figure>
+    <figure><img src="pbi3.jpg" alt="Profitability page" loading="lazy" width="1522" height="880"><figcaption>03 · Profitability: the least profitable large client, and utilization after the spring hires</figcaption></figure>
+    <figure><img src="pbi4.jpg" alt="Cash page" loading="lazy" width="1522" height="880"><figcaption>04 · Cash: receivables up 42% and DSO at 54 days pushed the business onto its credit line</figcaption></figure>
+  </div>
+  <div class="cbar" style="margin-bottom:18px"><span class="note">Exported from Power BI Desktop. Month slicer set to November 2026.</span><div class="nav pnav"><button aria-label="Previous page" data-d="-1">←</button><button aria-label="Next page" data-d="1">→</button></div></div>
+  <div class="tech"><span>Star schema: 4 dimensions, 6 fact tables</span><span>49 DAX measures</span><span>Custom report theme</span><span>Open in Power BI Desktop</span></div>
+  <button class="btn dl" data-f="Northpoint_KPI_Dashboard_PowerBI_PBIP.zip">Download the Power BI project (.zip)</button>
+</div></section>
+
+<style>
+.models{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
+.mdl{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.mdl h3{font-size:20px}
+.mdl p{font-size:15px;color:var(--mute);flex:1}
+.mdl .btn{align-self:flex-start}
+</style>
+<section class="band" id="models"><div class="wrap">
+  <p class="eyebrow">Excel models and summary</p>
+  <h2 style="font-size:clamp(26px,3vw,36px)">The data and models behind every page</h2>
+  <div class="models">
+    <div class="mdl"><h3>Northpoint dataset</h3><p>Monthly GL actuals and budget, client revenue, timesheets, team, balance sheet, receivables aging and pipeline, with built-in checks: the single source for the dashboard and the reviews.</p><button class="btn ghost dl" data-f="Northpoint_Digital_Dataset.xlsx">Download (.xlsx)</button></div>
+    <div class="mdl"><h3>FY2027 forecast model</h3><p>Driver-based forecast with inputs, P&amp;L, cash, headcount and downside, base and upside scenarios, plus FY2026 budget vs actual.</p><button class="btn ghost dl" data-f="Northpoint_Forecast_Model_FY2027.xlsx">Download (.xlsx)</button></div>
+    <div class="mdl"><h3>One-page case study</h3><p>The whole story for an owner in 90 seconds: problem, four findings, decisions and the value of each.</p><button class="btn ghost dl" data-f="Northpoint_Case_Study_One_Pager.pdf">Download (.pdf)</button></div>
+  </div>
+</div></section>
+
+<style>
+.connect{background:var(--deep);color:#E7ECF2;text-align:center}
+.connect h2{color:#fff;font-size:clamp(28px,3.4vw,40px)}
+.connect p{margin:14px auto 22px;max-width:56ch;color:#D3DCE7}
+.connect .btn{background:#11999B;border-color:#11999B;color:#fff}
+.connect .mail{display:block;margin-top:14px;font-size:16px;color:#9FD6CF}
+#msg{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#1E3658;color:#fff;padding:10px 16px;border-radius:6px;font-size:15px;display:none;max-width:90vw}
+</style>
+<footer class="band connect" id="connect"><div class="wrap">
+  <h2>Let's connect</h2>
+  <p>Open to FP&amp;A projects, management reporting and profitability reviews.</p>
+  <a class="btn" href="https://www.linkedin.com/in/rodrigo-hern%C3%A1ndez-mc-kelligan-b6398516a" target="_blank" rel="noopener">Connect on LinkedIn</a>
+  <span class="mail">rodrigomckelligan@gmail.com</span>
+</div></footer>
+<div id="msg" role="status" aria-live="polite"></div>
+
+<script>
+{
+const cases=[
+ {id:'management-pack',n:'Case 1 · Monthly Management Pack',t:'Revenue was on plan but EBITDA was 33% behind. The pack showed why, and what to decide',
+  f:[['Context','Sales were within 2% of budget, yet cash had fallen $374K and the credit line was open.'],['What I built','A 9-page pack: P&L vs budget and prior year, revenue quality, capacity, EBITDA bridge, cash and a three-scenario outlook.'],['Decisions','Five decisions with owners, dates and impact.']],
+  img:[['mp2','Executive summary: the answer first'],['mp3','Management P&L'],['mp6','EBITDA bridge, budget to actual'],['mp7','Cash walk: distributions vs profit'],['mp9','Five decisions with owner, deadline and impact']],file:'Northpoint_Management_Pack.pdf'},
+ {id:'profitability',n:'Case 2 · Client & Service Profitability Review',t:'A healthy average hid three pockets of weak profit worth an estimated $220–240K a year',
+  f:[['Context','Contribution margin averaged 64.7%, but nobody could say which clients or services made money.'],['What I built','Margin and revenue per hour for 23 clients, 4 service lines and 17 fixed-fee projects.'],['Decisions','Five actions with owners, plus monthly client-profitability monitoring.']],
+  img:[['pr2','Overview: three pockets of weak profit'],['pr3','Client matrix: margin vs size'],['pr4','Service-line economics'],['pr6','Improvement agenda with annual impact']],file:'Northpoint_Profitability_Review.pdf'},
+ {id:'hiring',n:'Case 3 · Hiring Decision Review',t:'Can we afford two senior hires? Yes, but not at once: approve one now and gate the other',
+  f:[['Context','The founders planned two senior hires for 2027.'],['What I built','EBITDA and credit-line scenarios with and without the hires, break-even per role and decision gates.'],['Decisions','Approve one role now; hire the second when one of three demand gates is met.']],
+  img:[['hr2','Recommendation in one line'],['hr3','EBITDA by scenario'],['hr4','Credit-line risk in the downside'],['hr5','What each role must earn back'],['hr6','Gates to approve, triggers to pause']],file:'Northpoint_Hiring_Decision_Review.pdf'}];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('cases').innerHTML=cases.map(c=>`<section class="band case" id="${c.id}"><div class="wrap">
+ <div class="chead"><div><p class="eyebrow">${esc(c.n)}</p><h2>${esc(c.t)}</h2></div>
+ <div class="facts">${c.f.map(([a,b])=>`<p><b>${esc(a)}.</b> ${esc(b)}</p>`).join('')}</div></div>
+ <div class="strip" tabindex="0" aria-label="Sample pages">${c.img.map(([i,cap])=>`<figure><img src="${i}.jpg" alt="${esc(cap)}" loading="lazy" width="1467" height="825"><figcaption>${esc(cap)}</figcaption></figure>`).join('')}</div>
+ <div class="cbar"><button class="btn ghost dl" data-f="${c.file}">Download full deck (.pdf)</button>
+ <div class="nav"><button aria-label="Previous page" data-d="-1">←</button><button aria-label="Next page" data-d="1">→</button></div></div>
+</div></section>`).join('');
+const msg=document.getElementById('msg');let mt;
+const say=t=>{msg.textContent=t;msg.style.display='block';clearTimeout(mt);mt=setTimeout(()=>msg.style.display='none',4000)};
+const step=(strip,d)=>{const w=strip.querySelector('figure').getBoundingClientRect().width+16;strip.scrollBy({left:d*w,behavior:'smooth'})};
+document.querySelectorAll('.case,.pbi').forEach(sec=>{const s=sec.querySelector('.strip');
+ sec.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>step(s,+b.dataset.d)));
+ s.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(s,1)}if(e.key==='ArrowLeft'){e.preventDefault();step(s,-1)}});});
+document.addEventListener('click',e=>{const b=e.target.closest('.dl');if(!b)return;
+ const a=document.createElement('a');a.href=b.dataset.f;a.download=b.dataset.f;document.body.appendChild(a);a.click();a.remove();say('Downloading '+b.dataset.f);});
+}
+</script>
+</body>
+</html>
