@@ -60,7 +60,7 @@ a{color:var(--teal)}
     <p class="contact">rodrigomckelligan@gmail.com</p>
   </div>
   <div class="fan" aria-hidden="true">
-    <img src="img/hr2.jpg" alt=""><img src="img/pr3.jpg" alt=""><img src="img/mp2.jpg" alt="">
+    <img src="hr2.jpg" alt=""><img src="pr3.jpg" alt=""><img src="mp2.jpg" alt="">
   </div>
 </div></header>
 
@@ -121,10 +121,10 @@ a{color:var(--teal)}
   <h2 style="font-size:clamp(26px,3vw,36px)">KPI dashboard: four pages, each headed by the finding, not the metric</h2>
   <p style="max-width:68ch;margin-top:12px">Built as a Power BI project (PBIP) on the same Northpoint dataset, with a custom theme, a month slicer and five KPI cards per page. Every page title and chart title states what the data shows.</p>
   <div class="strip pstrip" tabindex="0" aria-label="Dashboard pages" style="margin-top:22px">
-    <figure><img src="img/pbi1.jpg" alt="Overview page" loading="lazy" width="1522" height="880"><figcaption>01 · Overview: net revenue is 2% below budget, but EBITDA is 33% behind</figcaption></figure>
-    <figure><img src="img/pbi2.jpg" alt="Revenue and clients page" loading="lazy" width="1522" height="880"><figcaption>02 · Revenue &amp; Clients: retainers up 12%, project fees down 10%, one client at 24%</figcaption></figure>
-    <figure><img src="img/pbi3.jpg" alt="Profitability page" loading="lazy" width="1522" height="880"><figcaption>03 · Profitability: the least profitable large client, and utilization after the spring hires</figcaption></figure>
-    <figure><img src="img/pbi4.jpg" alt="Cash page" loading="lazy" width="1522" height="880"><figcaption>04 · Cash: receivables up 42% and DSO at 54 days pushed the business onto its credit line</figcaption></figure>
+    <figure><img src="pbi1.jpg" alt="Overview page" loading="lazy" width="1522" height="880"><figcaption>01 · Overview: net revenue is 2% below budget, but EBITDA is 33% behind</figcaption></figure>
+    <figure><img src="pbi2.jpg" alt="Revenue and clients page" loading="lazy" width="1522" height="880"><figcaption>02 · Revenue &amp; Clients: retainers up 12%, project fees down 10%, one client at 24%</figcaption></figure>
+    <figure><img src="pbi3.jpg" alt="Profitability page" loading="lazy" width="1522" height="880"><figcaption>03 · Profitability: the least profitable large client, and utilization after the spring hires</figcaption></figure>
+    <figure><img src="pbi4.jpg" alt="Cash page" loading="lazy" width="1522" height="880"><figcaption>04 · Cash: receivables up 42% and DSO at 54 days pushed the business onto its credit line</figcaption></figure>
   </div>
   <div class="cbar" style="margin-bottom:18px"><span class="note">Exported from Power BI Desktop. Month slicer set to November 2026.</span><div class="nav pnav"><button aria-label="Previous page" data-d="-1">←</button><button aria-label="Next page" data-d="1">→</button></div></div>
   <div class="tech"><span>Star schema: 4 dimensions, 6 fact tables</span><span>49 DAX measures</span><span>Custom report theme</span><span>Open in Power BI Desktop</span></div>
@@ -180,7 +180,7 @@ const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&q
 document.getElementById('cases').innerHTML=cases.map(c=>`<section class="band case" id="${c.id}"><div class="wrap">
  <div class="chead"><div><p class="eyebrow">${esc(c.n)}</p><h2>${esc(c.t)}</h2></div>
  <div class="facts">${c.f.map(([a,b])=>`<p><b>${esc(a)}.</b> ${esc(b)}</p>`).join('')}</div></div>
- <div class="strip" tabindex="0" aria-label="Sample pages">${c.img.map(([i,cap])=>`<figure><img src="img/${i}.jpg" alt="${esc(cap)}" loading="lazy" width="1467" height="825"><figcaption>${esc(cap)}</figcaption></figure>`).join('')}</div>
+ <div class="strip" tabindex="0" aria-label="Sample pages">${c.img.map(([i,cap])=>`<figure><img src="${i}.jpg" alt="${esc(cap)}" loading="lazy" width="1467" height="825"><figcaption>${esc(cap)}</figcaption></figure>`).join('')}</div>
  <div class="cbar"><button class="btn ghost dl" data-f="${c.file}">Download full deck (.pdf)</button>
  <div class="nav"><button aria-label="Previous page" data-d="-1">←</button><button aria-label="Next page" data-d="1">→</button></div></div>
 </div></section>`).join('');
@@ -191,7 +191,7 @@ document.querySelectorAll('.case,.pbi').forEach(sec=>{const s=sec.querySelector(
  sec.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>step(s,+b.dataset.d)));
  s.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(s,1)}if(e.key==='ArrowLeft'){e.preventDefault();step(s,-1)}});});
 document.addEventListener('click',e=>{const b=e.target.closest('.dl');if(!b)return;
- const a=document.createElement('a');a.href='files/'+b.dataset.f;a.download=b.dataset.f;document.body.appendChild(a);a.click();a.remove();say('Downloading '+b.dataset.f);});
+ const a=document.createElement('a');a.href=b.dataset.f;a.download=b.dataset.f;document.body.appendChild(a);a.click();a.remove();say('Downloading '+b.dataset.f);});
 }
 </script>
 </body>
